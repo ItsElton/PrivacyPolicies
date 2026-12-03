@@ -1,6 +1,6 @@
 # Privacy Policy for Sifty: Photo Culling
 
-**Effective date:** December 2, 2026
+**Effective date:** December 3, 2026
 
 This policy explains what information the app **Sifty: Photo Culling** (the "app", shown as "Sifty" on your phone) uses, where it is kept, and how you can delete it. The app is made by **ItsElton** ("we", "us").
 
@@ -9,7 +9,7 @@ This policy explains what information the app **Sifty: Photo Culling** (the "app
 - The app cannot connect to the internet. It does not have that permission, so nothing can leave your phone through it.
 - We don't run any servers, and we never receive your photos or any other information.
 - The app has no ads, no in-app purchases, no accounts, and no analytics or tracking.
-- Your photos stay on your phone. The app only shows them, and moves or trashes the ones you decide on. It deletes a photo for good only when you tell it to.
+- Your photos stay on your phone. The app only shows them, and moves or deletes the ones you decide on. A photo you delete waits in Android's trash for about 30 days before it is gone for good.
 
 ## What the app accesses
 
@@ -17,7 +17,7 @@ The app is a tool for going through the photos on your phone and deciding which 
 
 - **Photos** (read access to the images on your phone). The app lists your photos and shows them. It also reads the technical details stored inside each photo file, such as the capture time, the camera model and the exposure values. It uses these to show photo information and to group photos that were shot in one burst. If you choose "Select photos" when Android asks, the app only sees the photos you picked.
 - **Media location.** Photo files can contain the place where they were taken. The app asks for this permission so that this information stays intact inside your files when it moves them, and so that Android lets it move files without asking you each time. The app does not show, use or store the location.
-- **Media management** (optional). If you turn this on, the app can move photos, and put them in the trash, without Android asking you to confirm every time. Without it, the app only records your decisions, and moves or trashes the photos when you allow it.
+- **Media management** (optional). If you turn this on, the app can move photos, and put them in the trash, without Android asking you to confirm every time. Without it, the app only records your decisions, and moves or deletes the photos when you allow it.
 
 The app handles photos only. It does not access your videos, contacts, microphone, camera or anything else.
 
@@ -25,8 +25,9 @@ The app handles photos only. It does not access your videos, contacts, microphon
 
 Only what you tell it to:
 
-- A photo you **trash** goes to Android's own trash, the same trash your gallery app uses. It stays in its folder, hidden, and Android deletes it about 30 days later. Until then you can bring it back from the app's Trash screen, with Undo, or from your gallery app's trash.
-- The app deletes a photo for good only when you choose **Delete now** or **Empty trash** in the app's Trash screen and confirm. This is only possible for photos the app itself put in the trash.
+- A photo you **delete** goes to Android's own trash, the same trash your gallery app uses. It stays in its folder, hidden, and Android deletes it for good about 30 days later. Until then you can bring it back from the app's Trash screen, with Undo, or from your gallery app's trash.
+- The app deletes a photo for good earlier than that only when you choose **Delete for good** or **Empty trash** in the app's Trash screen and confirm. This is only possible for photos the app itself put in the trash.
+- The Trash screen also lists photos that other apps put in Android's trash, so that you can restore them. The app never deletes those.
 - A photo you **keep** or **star** stays where it is, or is moved to a folder you chose in the settings.
 - **Move to** moves a photo to the folder you pick.
 - RAW files that belong to a photo are moved together with it, unless you turn that off.
@@ -37,7 +38,7 @@ The app never uploads, shares or copies your photos anywhere outside your phone.
 
 The app keeps its own records in its private storage on your phone, where other apps cannot read them:
 
-- your decisions (keep, trash, star ratings) and when you made them
+- your decisions (keep, delete, star ratings) and when you made them
 - the list of your photos with their file names, folders, sizes and capture details
 - your review sessions and the history that Undo uses
 - your settings
@@ -45,13 +46,9 @@ The app keeps its own records in its private storage on your phone, where other 
 
 None of this is sent to us or to anyone else.
 
-## Export files
-
-In the app's settings you can **export** your decisions and ratings to a file. You choose where it is saved. The file contains file names, folder names, file sizes, capture times and your decisions; it does not contain the photos themselves. The app creates this file only when you ask for it, and what happens to the file afterwards is up to you.
-
 ## Android backup
 
-The app's data is not included in Android's cloud backup and is not copied by Android when you set up a new phone. To take your decisions to another phone, use Export and Import in the app's settings.
+The app's data is not included in Android's cloud backup and is not copied by Android when you set up a new phone. Your decisions and ratings exist only in the app on this phone.
 
 ## Other apps on your phone
 
